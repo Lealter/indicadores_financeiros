@@ -2,7 +2,7 @@
   "_metadados": {
     "script": "Análise Fundamentalista de Ações",
     "versao": "1.1",
-    "data_execucao": "2026-12-23 13:21:57",
+    "data_execucao": "2026-12-24 13:30:17",
     "total_ativos": 22,
     "sucesso": 22,
     "falhas": 0,
@@ -47,23 +47,23 @@
         "resumo_negocio": "Banco do Brasil S.A., together with its subsidiaries, provides banking products and services for individuals, companies, and public sectors in Brazil and internationally. The company operates through Banking, Investments, Fund Management, Insurance (including insurance, private pension funds and capitalization) and Electronic Payments segments. Its Banking segment offers various products and services, including deposits, loans, and other services to retail, wholesale, and public sectors. This segment also engages in the business with micro-entrepreneurs and other activities through banking correspondents. Its Investments segment engages in the structuring and distribution of debt and equity instruments in the primary and secondary markets; and provision of financial services. The company's Fund Management segment is involved in the purchase, sale, and custody of securities and portfolio management; and the structuring, organization, and management of investment funds and clubs. Its Insurance segment provides life, property, and automobile insurance products, as well as private pension and capitalization plans. The company's Electronic Payment segment provides capture, transmission, processing, and financial settlement services for electronic payment transactions. Its Other segment engages in the provision of credit recovery and consortium management services. This segment is also involved in the development, manufacturing, sale, rental, and integration of digital electronic systems, peripherals, programs, inputs, and computing supplies. The company was incorporated in 1808 and is headquartered in Brasília, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:49",
+        "data_coleta": "2026-12-24 13:30:00",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 14.54,
-        "pe_ratio_trailing": 7.533679,
-        "pe_ratio_forward": 5.2232075,
-        "pb_ratio": 0.45571366,
-        "ps_ratio": 1.1705358,
+        "preco_atual": 14.44,
+        "pe_ratio_trailing": 7.4818654,
+        "pe_ratio_forward": 5.1872845,
+        "pb_ratio": 0.45257944,
+        "ps_ratio": 1.1624852,
         "ev_ebitda": null,
-        "ev_receita": 13.34,
+        "ev_receita": 13.335,
         "eps_ttm": 1.93,
         "eps_forward": 2.78373,
-        "dividend_yield_ttm_pct": 0.96,
+        "dividend_yield_ttm_pct": 0.97,
         "dividendo_por_acao": 0.14,
         "payout_ratio_pct": 10.89,
-        "peg_ratio": 4.29
+        "peg_ratio": 4.15
       },
       "rentabilidade": {
         "gross_margin_pct": 0.0,
@@ -93,19 +93,19 @@
         "operating_cash_flow_bi": 32.939
       },
       "mercado": {
-        "market_cap_bi": 83.008,
-        "enterprise_value_bi": 945.976,
+        "market_cap_bi": 82.437,
+        "enterprise_value_bi": 945.633,
         "acoes_em_circulacao_bi": 5.709,
         "float_acoes_bi": 2.588,
         "beta": 0.374,
         "52w_max": 27.81,
         "52w_min": 14.02,
-        "media_50d": 17.0862,
-        "media_200d": 20.3623,
-        "volume_medio_30d": 56169557,
+        "media_50d": 16.8912,
+        "media_200d": 20.31745,
+        "volume_medio_30d": 55970191,
         "short_ratio": null,
         "insider_ownership_pct": 50.0,
-        "institutional_ownership_pct": 17.53
+        "institutional_ownership_pct": 17.52
       },
       "historico_financeiro": {
         "anual": [
@@ -226,23 +226,23 @@
         "resumo_negocio": "Banco Bradesco S.A., together with its subsidiaries, provides various banking products and services in Brazil and internationally. It operates in two segments, Banking and Insurance. The company engages in banking operations, including investment, national, international, and private banking, as well as investment fund management, consortium administration, middle market and corporate activities, and leasing. It also provides retail banking products, such as demand, savings, and time deposits, as well as mutual funds, foreign exchange services, and various loans and advances comprising overdrafts, credit cards, and loans with repayments in installments; and fund management and treasury services, corporate finance, and hedge and finance operations, which include working capital financing. In addition, the company provides insurance products, such as life, pension, health, and non-life, as well as related insurance operations, supplemental pension plans, and capitalization bonds. Further, it offers cards, consortia, service packages and fees, auctions, debt renegotiation, and accounts; and various services comprising related transactions and inquiries, profile and help, purchases and benefits, and permissions. The company serves individuals, corporates, and businesses. Banco Bradesco S.A. was founded in 1943 and is headquartered in Osasco, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:49",
+        "data_coleta": "2026-12-24 13:30:01",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 14.06,
-        "pe_ratio_trailing": 6.0085473,
-        "pe_ratio_forward": 5.384951,
-        "pb_ratio": 0.7619771,
-        "ps_ratio": 1.6370283,
+        "preco_atual": 14.22,
+        "pe_ratio_trailing": 6.025424,
+        "pe_ratio_forward": 5.446231,
+        "pb_ratio": 0.7706482,
+        "ps_ratio": 1.6556574,
         "ev_ebitda": null,
-        "ev_receita": 7.133,
-        "eps_ttm": 2.34,
+        "ev_receita": 7.151,
+        "eps_ttm": 2.36,
         "eps_forward": 2.61098,
-        "dividend_yield_ttm_pct": 1.64,
+        "dividend_yield_ttm_pct": 1.62,
         "dividendo_por_acao": 0.23,
         "payout_ratio_pct": 53.23,
-        "peg_ratio": 0.7
+        "peg_ratio": 0.69
       },
       "rentabilidade": {
         "gross_margin_pct": 0.0,
@@ -272,19 +272,19 @@
         "operating_cash_flow_bi": -215.506
       },
       "mercado": {
-        "market_cap_bi": 156.985,
-        "enterprise_value_bi": 684.034,
+        "market_cap_bi": 158.772,
+        "enterprise_value_bi": 685.726,
         "acoes_em_circulacao_bi": 5.574,
         "float_acoes_bi": 7.213,
         "beta": 0.28,
         "52w_max": 23.0,
         "52w_min": 13.44,
-        "media_50d": 15.3304,
-        "media_200d": 17.663984,
-        "volume_medio_30d": 70026232,
+        "media_50d": 15.1974,
+        "media_200d": 17.640085,
+        "volume_medio_30d": 70280857,
         "short_ratio": null,
         "insider_ownership_pct": 2.33,
-        "institutional_ownership_pct": 33.95
+        "institutional_ownership_pct": 33.91
       },
       "historico_financeiro": {
         "anual": [
@@ -414,20 +414,20 @@
         "resumo_negocio": "BB Seguridade Participações S.A., through its subsidiaries operates in the insurance, pension plans, and bonds, businesses in Brazil. The company operates through two segments, Insurance and Brokerage. The Insurance segment offers insurance products and services, including life, property and vehicle insurance, property insurance, rural, special risks and financial, transport, hulls, and housing people, as well as supplementary pension, dental, and capitalization plans. Its Brokerage segment engages in the brokerage and administration, implementation, promotion, and viability of insurance businesses in the basic, life, and capitalization sectors, as well as open pension plans and dental plans. The company was founded in 1981 and is headquartered in Brasília, Brazil. BB Seguridade Participações S.A. operates as a subsidiary of Banco do Brasil S.A."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:50",
+        "data_coleta": "2026-12-24 13:30:02",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 35.92,
-        "pe_ratio_trailing": 7.578059,
-        "pe_ratio_forward": 8.257964,
-        "pb_ratio": 5.173556,
-        "ps_ratio": 6.695454,
-        "ev_ebitda": 6.526,
-        "ev_receita": 6.238,
+        "preco_atual": 36.26,
+        "pe_ratio_trailing": 7.649789,
+        "pe_ratio_forward": 8.376533,
+        "pb_ratio": 5.222526,
+        "ps_ratio": 6.75883,
+        "ev_ebitda": 6.612,
+        "ev_receita": 6.32,
         "eps_ttm": 4.74,
-        "eps_forward": 4.34974,
-        "dividend_yield_ttm_pct": 12.78,
+        "eps_forward": 4.32876,
+        "dividend_yield_ttm_pct": 12.66,
         "dividendo_por_acao": 4.59,
         "payout_ratio_pct": 96.84,
         "peg_ratio": 0.36
@@ -460,16 +460,16 @@
         "operating_cash_flow_bi": 3.271
       },
       "mercado": {
-        "market_cap_bi": 69.73,
-        "enterprise_value_bi": 64.967,
+        "market_cap_bi": 70.39,
+        "enterprise_value_bi": 65.821,
         "acoes_em_circulacao_bi": 1.941,
         "float_acoes_bi": 0.616,
         "beta": 0.061,
         "52w_max": 44.34,
         "52w_min": 33.02,
-        "media_50d": 38.311,
-        "media_200d": 37.867,
-        "volume_medio_30d": 7240390,
+        "media_50d": 38.2026,
+        "media_200d": 37.8757,
+        "volume_medio_30d": 7213911,
         "short_ratio": null,
         "insider_ownership_pct": 68.25,
         "institutional_ownership_pct": 13.72
@@ -602,23 +602,23 @@
         "resumo_negocio": "Bradespar S.A., through its interest in VALE, operates as a mining company in the production of iron ore and pellets, and nickel in Brazil. It also produces copper, platinum group metals, gold, cobalt, and silver. The company was founded in 1942 and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:50",
+        "data_coleta": "2026-12-24 13:30:03",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 14.82,
-        "pe_ratio_trailing": 10.585714,
-        "pe_ratio_forward": 2.333645,
-        "pb_ratio": 0.7074323,
+        "preco_atual": 14.96,
+        "pe_ratio_trailing": 10.685715,
+        "pe_ratio_forward": 2.3556902,
+        "pb_ratio": 0.71411526,
         "ps_ratio": null,
         "ev_ebitda": null,
         "ev_receita": null,
         "eps_ttm": 1.4,
         "eps_forward": 6.35058,
-        "dividend_yield_ttm_pct": 21.59,
+        "dividend_yield_ttm_pct": 21.39,
         "dividendo_por_acao": 3.2,
         "payout_ratio_pct": 168.83,
-        "peg_ratio": 1.28
+        "peg_ratio": 1.27
       },
       "rentabilidade": {
         "gross_margin_pct": 0.0,
@@ -648,16 +648,16 @@
         "operating_cash_flow_bi": 0.809
       },
       "mercado": {
-        "market_cap_bi": 5.826,
-        "enterprise_value_bi": 5.315,
+        "market_cap_bi": 5.881,
+        "enterprise_value_bi": 5.37,
         "acoes_em_circulacao_bi": 0.255,
         "float_acoes_bi": 0.303,
         "beta": 0.573,
         "52w_max": 25.63,
         "52w_min": 14.67,
-        "media_50d": 17.4372,
-        "media_200d": 21.02255,
-        "volume_medio_30d": 4701827,
+        "media_50d": 17.3334,
+        "media_200d": 20.9851,
+        "volume_medio_30d": 4703040,
         "short_ratio": null,
         "insider_ownership_pct": 1.12,
         "institutional_ownership_pct": 78.57
@@ -763,23 +763,23 @@
         "resumo_negocio": "Companhia Energética de Minas Gerais - CEMIG, through its subsidiaries, engages in the generation, transmission, distribution, and sale of energy in Brazil. As of December 31, 2025, the company operated 32 hydro plants with a total capacity of 4,434 M, 2 wind farms with a total capacity of 71 MW, and 12 photovoltaic power stations with a total capacity of 169 MW; 365,577 miles of distribution lines; and 4,865 miles of transmission lines. It is also involved in the acquisition, transportation, and distribution of gas and its sub products and derivatives; sale and trading of energy; construction, implementation, operation and maintenance of electricity transmission; marketing and intermediation of energy-related business; installation, operation, maintenance and rental of solar plants; and distributed generation, account services, cogeneration, energy efficiency, and supply and storage management activities. The company was incorporated in 1952 and is headquartered in Belo Horizonte, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:50",
+        "data_coleta": "2026-12-24 13:30:04",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 11.04,
-        "pe_ratio_trailing": 6.8148146,
-        "pe_ratio_forward": 10.1599455,
-        "pb_ratio": 1.0281245,
-        "ps_ratio": 0.71318156,
-        "ev_ebitda": 5.747,
-        "ev_receita": 1.165,
-        "eps_ttm": 1.62,
-        "eps_forward": 1.08662,
-        "dividend_yield_ttm_pct": 10.33,
-        "dividendo_por_acao": 1.14,
+        "preco_atual": 10.87,
+        "pe_ratio_trailing": 6.8797464,
+        "pe_ratio_forward": 10.229432,
+        "pb_ratio": 1.0122927,
+        "ps_ratio": 0.7021996,
+        "ev_ebitda": 5.693,
+        "ev_receita": 1.154,
+        "eps_ttm": 1.58,
+        "eps_forward": 1.06262,
+        "dividend_yield_ttm_pct": 11.5,
+        "dividendo_por_acao": 1.25,
         "payout_ratio_pct": 79.06,
-        "peg_ratio": 3.71
+        "peg_ratio": 3.56
       },
       "rentabilidade": {
         "gross_margin_pct": 12.72,
@@ -809,16 +809,16 @@
         "operating_cash_flow_bi": 3.86
       },
       "mercado": {
-        "market_cap_bi": 31.582,
-        "enterprise_value_bi": 51.59,
+        "market_cap_bi": 31.096,
+        "enterprise_value_bi": 51.104,
         "acoes_em_circulacao_bi": 1.904,
         "float_acoes_bi": 2.373,
         "beta": 0.086,
         "52w_max": 13.87,
         "52w_min": 9.86,
-        "media_50d": 10.9764,
-        "media_200d": 11.35315,
-        "volume_medio_30d": 18251670,
+        "media_50d": 10.9558,
+        "media_200d": 11.34845,
+        "volume_medio_30d": 18184788,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
         "institutional_ownership_pct": 52.45
@@ -942,23 +942,23 @@
         "resumo_negocio": "CSN Mineração S.A. engages in the iron ore mining business in Brazil, Asia, and Europe. The company operates Casa de Pedra, Engenho, and Pires mines. It also operates a hydroelectric power plant. The company was founded in 1913 and is based in São Paulo, Brazil. CSN Mineração S.A. operates as a subsidiary of Companhia Siderúrgica Nacional."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:51",
+        "data_coleta": "2026-12-24 13:30:05",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 4.81,
-        "pe_ratio_trailing": 20.913042,
-        "pe_ratio_forward": -1808.2706,
-        "pb_ratio": 3.882163,
-        "ps_ratio": 1.6589707,
-        "ev_ebitda": 7.62,
-        "ev_receita": 1.831,
+        "preco_atual": 4.84,
+        "pe_ratio_trailing": 21.043478,
+        "pe_ratio_forward": -1819.549,
+        "pb_ratio": 3.9063764,
+        "ps_ratio": 1.6693178,
+        "ev_ebitda": 7.663,
+        "ev_receita": 1.841,
         "eps_ttm": 0.23,
         "eps_forward": -0.00266,
-        "dividend_yield_ttm_pct": 4.57,
+        "dividend_yield_ttm_pct": 4.55,
         "dividendo_por_acao": 0.22,
         "payout_ratio_pct": 164.88,
-        "peg_ratio": 0.42
+        "peg_ratio": 0.4
       },
       "rentabilidade": {
         "gross_margin_pct": 42.14,
@@ -988,16 +988,16 @@
         "operating_cash_flow_bi": 0.066
       },
       "mercado": {
-        "market_cap_bi": 25.818,
-        "enterprise_value_bi": 28.497,
+        "market_cap_bi": 25.979,
+        "enterprise_value_bi": 28.658,
         "acoes_em_circulacao_bi": 5.368,
         "float_acoes_bi": 0.36,
         "beta": 0.92,
         "52w_max": 7.07,
         "52w_min": 4.08,
-        "media_50d": 4.9228,
-        "media_200d": 5.06155,
-        "volume_medio_30d": 7659836,
+        "media_50d": 4.9192,
+        "media_200d": 5.0617,
+        "volume_medio_30d": 7598913,
         "short_ratio": null,
         "insider_ownership_pct": 92.18,
         "institutional_ownership_pct": 1.89
@@ -1112,23 +1112,23 @@
         "resumo_negocio": "CPFL Energia S.A., through its subsidiaries, operates as an energy company in Brazil. It operates through Distribution, Generation, Transmission, Commercialization, and Services segments. The company generates electricity through hydroelectric, solar, wind, and biomass sources. It also engages in operation and maintenance of electric energy transmission facilities; and commercialization of electricity. As of December 31, 2025, the company's distribution network consisted of 349,342 kilometers of distribution lines, as well as 12,154 kilometers of high voltage distribution lines; and 596 high voltage and medium voltage transformer substations with a total transformation capacity of 20,637 MVA. It serves residential, commercial, and industrial sectors. The company was founded in 1912 and is based in Campinas, Brazil. CPFL Energia S.A. operates as a subsidiary of State Grid Brazil Power Participações S.A."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:51",
+        "data_coleta": "2026-12-24 13:30:05",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 41.89,
-        "pe_ratio_trailing": 8.181641,
-        "pe_ratio_forward": 10.508465,
-        "pb_ratio": 2.0191844,
-        "ps_ratio": 1.0690371,
-        "ev_ebitda": 6.023,
-        "ev_receita": 1.837,
+        "preco_atual": 42.28,
+        "pe_ratio_trailing": 8.2578125,
+        "pe_ratio_forward": 10.606299,
+        "pb_ratio": 2.0379832,
+        "ps_ratio": 1.0789899,
+        "ev_ebitda": 6.067,
+        "ev_receita": 1.85,
         "eps_ttm": 5.12,
         "eps_forward": 3.98631,
-        "dividend_yield_ttm_pct": 8.9,
+        "dividend_yield_ttm_pct": 8.82,
         "dividendo_por_acao": 3.73,
         "payout_ratio_pct": 72.88,
-        "peg_ratio": 1.4
+        "peg_ratio": 1.39
       },
       "rentabilidade": {
         "gross_margin_pct": 32.23,
@@ -1158,19 +1158,19 @@
         "operating_cash_flow_bi": 6.199
       },
       "mercado": {
-        "market_cap_bi": 48.268,
-        "enterprise_value_bi": 82.94,
+        "market_cap_bi": 48.717,
+        "enterprise_value_bi": 83.539,
         "acoes_em_circulacao_bi": 1.152,
         "float_acoes_bi": 0.188,
         "beta": 0.111,
         "52w_max": 57.21,
         "52w_min": 40.24,
-        "media_50d": 44.248,
-        "media_200d": 45.95395,
-        "volume_medio_30d": 2087262,
+        "media_50d": 44.077,
+        "media_200d": 45.9246,
+        "volume_medio_30d": 2101780,
         "short_ratio": null,
         "insider_ownership_pct": 83.71,
-        "institutional_ownership_pct": 8.81
+        "institutional_ownership_pct": 8.83
       },
       "historico_financeiro": {
         "anual": [
@@ -1300,23 +1300,23 @@
         "resumo_negocio": "Companhia Paranaense de Energia - COPEL, together with its subsidiaries, engages in the research, study, planning, construction, production, transformation, transportation, distribution, and commercialization of electricity in Brazil. The company operates through three segments: Generation and Transmission of Electrical Energy; Electrical Energy Distribution; and Commercialization. It produces electricity from hydroelectric and wind power; and constructs, operates, and maintains substations, as well as lines for energy transmission. The company was formerly known as Companhia Paranaense de Energia Elétrica and changed its name to Companhia Paranaense de Energia - COPEL in October 1979. Companhia Paranaense de Energia - COPEL was founded in 1954 and is headquartered in Curitiba, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:51",
+        "data_coleta": "2026-12-24 13:30:06",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 15.06,
-        "pe_ratio_trailing": 12.7627125,
-        "pe_ratio_forward": 14.035807,
-        "pb_ratio": 1.8010045,
-        "ps_ratio": 1.5899965,
-        "ev_ebitda": 8.982,
-        "ev_receita": 2.324,
-        "eps_ttm": 1.18,
+        "preco_atual": 15.2,
+        "pe_ratio_trailing": 12.991453,
+        "pe_ratio_forward": 14.1662855,
+        "pb_ratio": 1.8177469,
+        "ps_ratio": 1.6047772,
+        "ev_ebitda": 9.039,
+        "ev_receita": 2.339,
+        "eps_ttm": 1.17,
         "eps_forward": 1.07297,
-        "dividend_yield_ttm_pct": 3.52,
+        "dividend_yield_ttm_pct": 3.49,
         "dividendo_por_acao": 0.53,
         "payout_ratio_pct": 90.36,
-        "peg_ratio": 14.31
+        "peg_ratio": 14.19
       },
       "rentabilidade": {
         "gross_margin_pct": 21.35,
@@ -1346,19 +1346,19 @@
         "operating_cash_flow_bi": 2.18
       },
       "mercado": {
-        "market_cap_bi": 44.722,
-        "enterprise_value_bi": 65.365,
+        "market_cap_bi": 45.138,
+        "enterprise_value_bi": 65.781,
         "acoes_em_circulacao_bi": 2.97,
         "float_acoes_bi": 1.904,
         "beta": 0.327,
         "52w_max": 18.0,
         "52w_min": 12.02,
-        "media_50d": 15.4732,
-        "media_200d": 15.3582,
-        "volume_medio_30d": 24053572,
+        "media_50d": 15.4282,
+        "media_200d": 15.3622,
+        "volume_medio_30d": 23944472,
         "short_ratio": null,
         "insider_ownership_pct": 15.93,
-        "institutional_ownership_pct": 63.74
+        "institutional_ownership_pct": 63.77
       },
       "historico_financeiro": {
         "anual": [
@@ -1488,23 +1488,23 @@
         "resumo_negocio": "Companhia de Saneamento de Minas Gerais plans, executes, expands, remodels, and explores public services, basic sanitation, water supply, sewage, sanitary, and solid waste in Brazil and internationally. It is involved in collection, treatment, and distribution of treated water to end consumers; collection, transportation, recycling, treatment, and final disposal of urban, domestic, and industrial waste; and urban cleaning and solid waste management, as well as drainage and management of urban rainwater. The company was formerly known as Companhia Mineira de Água e Esgotos and changed its name to Companhia de Saneamento de Minas Gerais in November 1974. Companhia de Saneamento de Minas Gerais was founded in 1963 and is headquartered in Belo Horizonte, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:52",
+        "data_coleta": "2026-12-24 13:30:07",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 60.45,
-        "pe_ratio_trailing": 18.098803,
-        "pe_ratio_forward": 14.842152,
-        "pb_ratio": 2.5209558,
-        "ps_ratio": 2.5548294,
-        "ev_ebitda": 10.3,
-        "ev_receita": 3.471,
-        "eps_ttm": 3.34,
-        "eps_forward": 4.07286,
-        "dividend_yield_ttm_pct": 1.12,
+        "preco_atual": 57.66,
+        "pe_ratio_trailing": 16.474285,
+        "pe_ratio_forward": 14.012628,
+        "pb_ratio": 2.404604,
+        "ps_ratio": 2.4369142,
+        "ev_ebitda": 9.95,
+        "ev_receita": 3.353,
+        "eps_ttm": 3.5,
+        "eps_forward": 4.11486,
+        "dividend_yield_ttm_pct": 1.18,
         "dividendo_por_acao": 0.68,
         "payout_ratio_pct": 48.6,
-        "peg_ratio": 1.62
+        "peg_ratio": 1.53
       },
       "rentabilidade": {
         "gross_margin_pct": 41.47,
@@ -1534,19 +1534,19 @@
         "operating_cash_flow_bi": 2.178
       },
       "mercado": {
-        "market_cap_bi": 22.922,
-        "enterprise_value_bi": 31.141,
+        "market_cap_bi": 21.864,
+        "enterprise_value_bi": 30.083,
         "acoes_em_circulacao_bi": 0.379,
         "float_acoes_bi": 0.246,
         "beta": 0.237,
         "52w_max": 67.82,
         "52w_min": 42.27,
-        "media_50d": 58.0926,
-        "media_200d": 57.86075,
-        "volume_medio_30d": 5792983,
+        "media_50d": 57.9738,
+        "media_200d": 57.87805,
+        "volume_medio_30d": 5808296,
         "short_ratio": null,
         "insider_ownership_pct": 35.03,
-        "institutional_ownership_pct": 50.98
+        "institutional_ownership_pct": 51.23
       },
       "historico_financeiro": {
         "anual": [
@@ -1667,20 +1667,20 @@
         "resumo_negocio": "Cury Construtora e Incorporadora S.A. operates in real estate businesses in Brazil. The company engages in selling real estate units; credit analysis services; residential real estate developments; rental of own properties; and provision of services relating to construction, supervision, studies, and projects, in addition to the execution of any construction works and civil engineering. It also provides construction, management, real estate administration, and electrical and hydraulic installation services. The company was founded in 1963 and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:52",
+        "data_coleta": "2026-12-24 13:30:08",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 26.68,
-        "pe_ratio_trailing": 7.152815,
-        "pe_ratio_forward": 5.8358397,
-        "pb_ratio": 4.6199136,
-        "ps_ratio": 1.2527418,
-        "ev_ebitda": 5.073,
-        "ev_receita": 1.265,
-        "eps_ttm": 3.73,
+        "preco_atual": 26.75,
+        "pe_ratio_trailing": 7.039474,
+        "pe_ratio_forward": 5.851151,
+        "pb_ratio": 4.632035,
+        "ps_ratio": 1.2560287,
+        "ev_ebitda": 5.129,
+        "ev_receita": 1.279,
+        "eps_ttm": 3.8,
         "eps_forward": 4.57175,
-        "dividend_yield_ttm_pct": 8.4,
+        "dividend_yield_ttm_pct": 8.37,
         "dividendo_por_acao": 2.24,
         "payout_ratio_pct": 113.46,
         "peg_ratio": 0.21
@@ -1713,19 +1713,19 @@
         "operating_cash_flow_bi": 0.838
       },
       "mercado": {
-        "market_cap_bi": 8.219,
-        "enterprise_value_bi": 8.3,
+        "market_cap_bi": 8.24,
+        "enterprise_value_bi": 8.393,
         "acoes_em_circulacao_bi": 0.308,
         "float_acoes_bi": 0.161,
         "beta": 0.04,
         "52w_max": 41.76,
         "52w_min": 19.6,
-        "media_50d": 27.7352,
-        "media_200d": 30.98915,
-        "volume_medio_30d": 5115909,
+        "media_50d": 27.5798,
+        "media_200d": 30.9432,
+        "volume_medio_30d": 5084729,
         "short_ratio": null,
         "insider_ownership_pct": 47.66,
-        "institutional_ownership_pct": 36.51
+        "institutional_ownership_pct": 36.48
       },
       "historico_financeiro": {
         "anual": [
@@ -1828,20 +1828,20 @@
         "resumo_negocio": "Caixa Seguridade Participações S.A., together with its subsidiaries, provides insurance products in Brazil and internationally. The company operates in three segments: Run-Off/Open Sea, Security, and Distribution. It offers life, home and housing, personal accident, and debt-free insurance products for individuals; and life, home and housing, car, and lender's insurance products for businesses. The company also provides social security, including private and corporate pension plans; capitalization; consortium; and brokerage and intermediation of security products. In addition, it engages in the acquisition of equity interests or holding; administration, marketing, and provision of private health and dental plans; structuring, administration, and marketing of credit letters; and reinsurance and retrocession transactions. The company was incorporated in 2015 and is headquartered in Brasília, Brazil. Caixa Seguridade Participações S.A. operates as a subsidiary of Caixa Econômica Federal."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:53",
+        "data_coleta": "2026-12-24 13:30:09",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 18.68,
-        "pe_ratio_trailing": 12.370861,
-        "pe_ratio_forward": 11.032821,
-        "pb_ratio": 4.0,
-        "ps_ratio": 9.317841,
-        "ev_ebitda": 11.152,
-        "ev_receita": 9.123,
-        "eps_ttm": 1.51,
+        "preco_atual": 18.82,
+        "pe_ratio_trailing": 12.381578,
+        "pe_ratio_forward": 11.115508,
+        "pb_ratio": 4.0299783,
+        "ps_ratio": 9.387674,
+        "ev_ebitda": 11.273,
+        "ev_receita": 9.223,
+        "eps_ttm": 1.52,
         "eps_forward": 1.69313,
-        "dividend_yield_ttm_pct": 7.71,
+        "dividend_yield_ttm_pct": 7.65,
         "dividendo_por_acao": 1.44,
         "payout_ratio_pct": 88.92,
         "peg_ratio": 0.61
@@ -1874,16 +1874,16 @@
         "operating_cash_flow_bi": 3.974
       },
       "mercado": {
-        "market_cap_bi": 56.04,
-        "enterprise_value_bi": 54.869,
+        "market_cap_bi": 56.46,
+        "enterprise_value_bi": 55.469,
         "acoes_em_circulacao_bi": 3.0,
         "float_acoes_bi": 0.6,
         "beta": -0.022,
         "52w_max": 22.54,
         "52w_min": 15.86,
-        "media_50d": 20.3434,
-        "media_200d": 19.51115,
-        "volume_medio_30d": 8384009,
+        "media_50d": 20.3028,
+        "media_200d": 19.5135,
+        "volume_medio_30d": 8314727,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
         "institutional_ownership_pct": 86.79
@@ -2016,20 +2016,20 @@
         "resumo_negocio": "Direcional Engenharia S.A. engages in the development and construction of affordable and mid-range residential real estate projects primarily in Brazil. The company focuses on the development, construction, and sale of housing units for low-income and middle-income families. The company was founded in 1981 and is based in Belo Horizonte, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:53",
+        "data_coleta": "2026-12-24 13:30:09",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 9.29,
-        "pe_ratio_trailing": 5.917197,
-        "pe_ratio_forward": 4.8176403,
-        "pb_ratio": 1.919025,
-        "ps_ratio": 0.9983105,
-        "ev_ebitda": 4.793,
-        "ev_receita": 1.244,
+        "preco_atual": 9.38,
+        "pe_ratio_trailing": 5.974522,
+        "pe_ratio_forward": 4.8643126,
+        "pb_ratio": 1.9376162,
+        "ps_ratio": 1.007982,
+        "ev_ebitda": 4.863,
+        "ev_receita": 1.262,
         "eps_ttm": 1.57,
         "eps_forward": 1.92833,
-        "dividend_yield_ttm_pct": 16.68,
+        "dividend_yield_ttm_pct": 16.52,
         "dividendo_por_acao": 1.55,
         "payout_ratio_pct": 98.73,
         "peg_ratio": 0.17
@@ -2062,19 +2062,19 @@
         "operating_cash_flow_bi": 0.599
       },
       "mercado": {
-        "market_cap_bi": 4.821,
-        "enterprise_value_bi": 6.008,
+        "market_cap_bi": 4.867,
+        "enterprise_value_bi": 6.096,
         "acoes_em_circulacao_bi": 0.519,
         "float_acoes_bi": 0.273,
         "beta": 0.298,
         "52w_max": 16.94,
         "52w_min": 7.79,
-        "media_50d": 9.4368,
-        "media_200d": 11.67575,
-        "volume_medio_30d": 14005259,
+        "media_50d": 9.3858,
+        "media_200d": 11.653,
+        "volume_medio_30d": 14064598,
         "short_ratio": null,
         "insider_ownership_pct": 28.12,
-        "institutional_ownership_pct": 64.81
+        "institutional_ownership_pct": 64.79
       },
       "historico_financeiro": {
         "anual": [
@@ -2204,23 +2204,23 @@
         "resumo_negocio": "ISA Energía Brasil S.A. engages in the electric power transmission business in Brazil. As of December 31, 2025, it had a total installed transformation capacity of 84,910 MVA together with transmission lines of 23,000 kilometers. It operates in the states of Bahia, Espírito Santo, Minas Gerais, Rio de Janeiro, and São Paulo. ISA Energía Brasil S.A. was incorporated in 1999 and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:53",
+        "data_coleta": "2026-12-24 13:30:10",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 25.98,
-        "pe_ratio_trailing": 5.8778276,
-        "pe_ratio_forward": 8.96536,
-        "pb_ratio": 0.7660553,
-        "ps_ratio": 1.748688,
-        "ev_ebitda": 7.305,
-        "ev_receita": 3.375,
-        "eps_ttm": 4.42,
+        "preco_atual": 25.9,
+        "pe_ratio_trailing": 5.913242,
+        "pe_ratio_forward": 8.937753,
+        "pb_ratio": 0.7636964,
+        "ps_ratio": 1.7433032,
+        "ev_ebitda": 7.299,
+        "ev_receita": 3.372,
+        "eps_ttm": 4.38,
         "eps_forward": 2.89782,
-        "dividend_yield_ttm_pct": 9.62,
+        "dividend_yield_ttm_pct": 9.65,
         "dividendo_por_acao": 2.5,
         "payout_ratio_pct": 46.16,
-        "peg_ratio": 8.56
+        "peg_ratio": 8.44
       },
       "rentabilidade": {
         "gross_margin_pct": 45.3,
@@ -2250,19 +2250,19 @@
         "operating_cash_flow_bi": -1.196
       },
       "mercado": {
-        "market_cap_bi": 18.272,
-        "enterprise_value_bi": 35.263,
+        "market_cap_bi": 18.216,
+        "enterprise_value_bi": 35.234,
         "acoes_em_circulacao_bi": 0.465,
         "float_acoes_bi": 0.388,
         "beta": 0.13,
         "52w_max": 32.19,
         "52w_min": 24.38,
-        "media_50d": 26.4702,
-        "media_200d": 27.67055,
-        "volume_medio_30d": 7173504,
+        "media_50d": 26.4024,
+        "media_200d": 27.659,
+        "volume_medio_30d": 7205837,
         "short_ratio": null,
         "insider_ownership_pct": 30.29,
-        "institutional_ownership_pct": 26.1
+        "institutional_ownership_pct": 26.16
       },
       "historico_financeiro": {
         "anual": [
@@ -2383,20 +2383,20 @@
         "resumo_negocio": "Itaúsa S.A., through its subsidiaries, operates a banking institution in Brazil and internationally. It operates through Dexco, Itaúsa, and Other segments. The company offers credit products, credit cards, asset management, investments, private banking, insurance, pension plans, and other financial services to individual and corporate clients. It also engages in the operation of platforms for highways, subways, trains, light rail, ferries, and airports; the distribution of LPG; and the transportation of natural gas through gas pipelines to distribution companies. In addition, the company manufactures and sells bathroom fixtures, fittings, and showers under the Deca, Hydra and Elizabeth brands; ceramic tiles under the Ceusa, Portinari, and Castelatto brands; medium- and high-density wood panels under the Duratex brand; laminate flooring under the Durafloor brand; dissolving wood pulp; and footwear, apparel, and textiles, as well as related components, including leather, resin, and natural and artificial rubber. Further, it provides private sanitation services. The company was formerly known as Itaúsa - Investimentos Itaú SA and changed its name to Itaúsa S.A. in June 2020. Itaúsa S.A. was incorporated in 1966 and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:53",
+        "data_coleta": "2026-12-24 13:30:11",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 12.7,
-        "pe_ratio_trailing": 7.5147924,
-        "pe_ratio_forward": 6.846361,
-        "pb_ratio": 1.4527569,
-        "ps_ratio": 16.392185,
-        "ev_ebitda": 83.577,
-        "ev_receita": 17.518,
+        "preco_atual": 12.82,
+        "pe_ratio_trailing": 7.5857983,
+        "pe_ratio_forward": 6.911051,
+        "pb_ratio": 1.4664837,
+        "ps_ratio": 16.547071,
+        "ev_ebitda": 84.316,
+        "ev_receita": 17.673,
         "eps_ttm": 1.69,
         "eps_forward": 1.855,
-        "dividend_yield_ttm_pct": 0.79,
+        "dividend_yield_ttm_pct": 0.78,
         "dividendo_por_acao": 0.1,
         "payout_ratio_pct": 21.79,
         "peg_ratio": 0.86
@@ -2429,19 +2429,19 @@
         "operating_cash_flow_bi": 2.185
       },
       "mercado": {
-        "market_cap_bi": 142.333,
-        "enterprise_value_bi": 152.11,
+        "market_cap_bi": 143.678,
+        "enterprise_value_bi": 153.455,
         "acoes_em_circulacao_bi": 7.354,
         "float_acoes_bi": 6.953,
         "beta": 0.253,
         "52w_max": 16.63,
         "52w_min": 11.49,
-        "media_50d": 13.5072,
-        "media_200d": 13.61055,
-        "volume_medio_30d": 33672840,
+        "media_50d": 13.449,
+        "media_200d": 13.6077,
+        "volume_medio_30d": 33590339,
         "short_ratio": null,
         "insider_ownership_pct": 20.54,
-        "institutional_ownership_pct": 35.39
+        "institutional_ownership_pct": 35.38
       },
       "historico_financeiro": {
         "anual": [
@@ -2571,23 +2571,23 @@
         "resumo_negocio": "MBRF Global Foods Company S.A., through its subsidiaries, operates in the food industry in Brazil and internationally. It operates through Beef North America, Beef South America, and BRF segments. The company produces, processes, distributes, and sells animal-based proteins, such as beef, pork, lamb, fish, and poultry; pasta, margarine, vegetable, pet food, and plant-based proteins; processed hamburgers; and various ready-to-eat products. It also engages in leather industrialization; trading activities; transportation; transportation leasing; energy generation, trading, and related services; processing, sale, distribution, and retail of animal feed and nutritional products; road freight; manufacture, distribution, and marketing of pet food products; and processing of canned meats and other processed products. In addition, the company provides administrative and marketing services, logistics services, and consulting services. It imports, sells, and exports its products to restaurant and supermarket chains, and homes. The company sells its products under the Sadia, Sadia Bassi, Perdigão, Perdigão Montana, Perdigão Na Brasa, Qualy, Claybom, Deline, Banvit, Paty, and Quickfood brands. MBRF Global Foods Company S.A. was founded in 1986 and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:54",
+        "data_coleta": "2026-12-24 13:30:12",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 18.23,
-        "pe_ratio_trailing": 58.80645,
-        "pe_ratio_forward": 16.413958,
-        "pb_ratio": 2.1921597,
-        "ps_ratio": 0.1501922,
-        "ev_ebitda": 7.777,
-        "ev_receita": 0.479,
-        "eps_ttm": 0.31,
+        "preco_atual": 18.49,
+        "pe_ratio_trailing": 57.78125,
+        "pe_ratio_forward": 16.648058,
+        "pb_ratio": 2.2234247,
+        "ps_ratio": 0.15233427,
+        "ev_ebitda": 7.824,
+        "ev_receita": 0.482,
+        "eps_ttm": 0.32,
         "eps_forward": 1.11064,
-        "dividend_yield_ttm_pct": 15.41,
+        "dividend_yield_ttm_pct": 15.2,
         "dividendo_por_acao": 2.81,
         "payout_ratio_pct": 0.0,
-        "peg_ratio": 0.19
+        "peg_ratio": 0.18
       },
       "rentabilidade": {
         "gross_margin_pct": 12.27,
@@ -2617,16 +2617,16 @@
         "operating_cash_flow_bi": 10.452
       },
       "mercado": {
-        "market_cap_bi": 24.859,
-        "enterprise_value_bi": 79.277,
+        "market_cap_bi": 25.213,
+        "enterprise_value_bi": 79.757,
         "acoes_em_circulacao_bi": 1.364,
         "float_acoes_bi": 0.752,
         "beta": 0.062,
         "52w_max": 22.81,
         "52w_min": 14.49,
-        "media_50d": 17.7644,
-        "media_200d": 17.48495,
-        "volume_medio_30d": 6258859,
+        "media_50d": 17.7622,
+        "media_200d": 17.49225,
+        "volume_medio_30d": 6252606,
         "short_ratio": null,
         "insider_ownership_pct": 46.42,
         "institutional_ownership_pct": 37.78
@@ -2759,23 +2759,23 @@
         "resumo_negocio": "Petróleo Brasileiro S.A. - Petrobras explores, produces, and sells oil and gas in Brazil, China, the United States, the Americas, Asia, Europe, Singapore, and internationally. It operates through three segments: Exploration and Production; Refining, Transportation & Marketing; and Gas & Low Carbon Energies. The Exploration and Production segment explores, develops, and produces crude oil, natural gas liquids, and natural gas primarily for supplies to the domestic refineries. Its Refining, Transportation and Marketing segment engages in the refining, logistics, transport, acquisition, and export of crude oil; trading of oil products; and production of fertilizers, as well as holding interests in petrochemical companies. The Gas and Low Carbon Energies segment is involved in the logistic and trading of natural gas and electricity; transportation and trading of liquefied natural gas; generation of electricity through thermoelectric power plants; renewable energy business; low carbon business; and natural gas processing business, as well as production of biodiesel and its co-products. It also engages in prospecting, drilling, refining, processing, trading, and transporting crude oil from producing onshore and offshore oil fields, and shale or other rocks, as well as oil products, natural gas, and other liquid hydrocarbons. In addition, the company engages in research, development, production, transportation, distribution, and trading of energy. Petróleo Brasileiro S.A. - Petrobras was incorporated in 1953 and is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:54",
+        "data_coleta": "2026-12-24 13:30:13",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 40.17,
-        "pe_ratio_trailing": 3.5802135,
-        "pe_ratio_forward": 2.776664,
-        "pb_ratio": 1.025844,
-        "ps_ratio": 0.93036956,
-        "ev_ebitda": 3.066,
-        "ev_receita": 1.401,
-        "eps_ttm": 11.22,
-        "eps_forward": 14.467,
-        "dividend_yield_ttm_pct": 9.11,
-        "dividendo_por_acao": 3.66,
+        "preco_atual": 41.04,
+        "pe_ratio_trailing": 3.7275205,
+        "pe_ratio_forward": 2.6397376,
+        "pb_ratio": 1.0480617,
+        "ps_ratio": 0.9505195,
+        "ev_ebitda": 3.078,
+        "ev_receita": 1.407,
+        "eps_ttm": 11.01,
+        "eps_forward": 15.547,
+        "dividend_yield_ttm_pct": 11.82,
+        "dividendo_por_acao": 4.85,
         "payout_ratio_pct": 33.39,
-        "peg_ratio": 2.73
+        "peg_ratio": 2.68
       },
       "rentabilidade": {
         "gross_margin_pct": 52.09,
@@ -2805,19 +2805,19 @@
         "operating_cash_flow_bi": 222.489
       },
       "mercado": {
-        "market_cap_bi": 548.862,
-        "enterprise_value_bi": 826.662,
+        "market_cap_bi": 560.749,
+        "enterprise_value_bi": 829.756,
         "acoes_em_circulacao_bi": 5.447,
         "float_acoes_bi": 7.884,
         "beta": -0.188,
         "52w_max": 59.79,
         "52w_min": 29.53,
-        "media_50d": 46.293,
-        "media_200d": 45.2837,
-        "volume_medio_30d": 52549501,
+        "media_50d": 45.9516,
+        "media_200d": 45.2539,
+        "volume_medio_30d": 52973278,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
-        "institutional_ownership_pct": 60.67
+        "institutional_ownership_pct": 60.76
       },
       "historico_financeiro": {
         "anual": [
@@ -2947,21 +2947,21 @@
         "resumo_negocio": "Marcopolo S.A. engages in the manufacture and sale of buses, bus bodies, and components in Brazil, South Africa, Australia, China, Mexico, Argentina, and internationally. The company offers intercity buses, urban buses and microbuses, electric buses, and hybrid buses; and Volare family of microbuses, such as complete bus, with chassis and body, bodywork for school transport, executive charter, urban transport, and special projects. It is also involved in the development and production of new models on rails; production of units with propulsion, passenger cars, and the manufacture of boxes for people movers, TRAMs, and EMUs; provision of credit solutions for the purchase of buses and minibuses; assembly, marketing, import, and export of refrigeration and air conditioning equipment; and seat foam business. The company was founded in 1949 and is headquartered in Caxias Do Sul, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:55",
+        "data_coleta": "2026-12-24 13:30:14",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 3.08,
-        "pe_ratio_trailing": 3.6235292,
-        "pe_ratio_forward": 4.0034833,
-        "pb_ratio": 0.8953488,
-        "ps_ratio": 0.427156,
-        "ev_ebitda": 4.695,
-        "ev_receita": 0.645,
-        "eps_ttm": 0.85,
+        "preco_atual": 3.11,
+        "pe_ratio_trailing": 3.616279,
+        "pe_ratio_forward": 4.042478,
+        "pb_ratio": 0.9040697,
+        "ps_ratio": 0.4313166,
+        "ev_ebitda": 4.726,
+        "ev_receita": 0.649,
+        "eps_ttm": 0.86,
         "eps_forward": 0.76933,
-        "dividend_yield_ttm_pct": 29.87,
-        "dividendo_por_acao": 0.92,
+        "dividend_yield_ttm_pct": 32.15,
+        "dividendo_por_acao": 1.0,
         "payout_ratio_pct": 117.46,
         "peg_ratio": 0.18
       },
@@ -2993,19 +2993,19 @@
         "operating_cash_flow_bi": 1.051
       },
       "mercado": {
-        "market_cap_bi": 3.798,
-        "enterprise_value_bi": 5.736,
+        "market_cap_bi": 3.835,
+        "enterprise_value_bi": 5.773,
         "acoes_em_circulacao_bi": 0.782,
         "float_acoes_bi": 0.766,
         "beta": 0.188,
         "52w_max": 7.14,
         "52w_min": 2.98,
-        "media_50d": 3.7,
-        "media_200d": 5.03275,
-        "volume_medio_30d": 23142486,
+        "media_50d": 3.666,
+        "media_200d": 5.019,
+        "volume_medio_30d": 23337137,
         "short_ratio": null,
         "insider_ownership_pct": 8.02,
-        "institutional_ownership_pct": 59.58
+        "institutional_ownership_pct": 59.43
       },
       "historico_financeiro": {
         "anual": [
@@ -3126,20 +3126,20 @@
         "resumo_negocio": "Transmissora Aliança de Energia Elétrica S.A., together with its subsidiaries, engages in the construction, operation, and maintenance of electric power transmission lines in Brazil. It operates approximately a total length of 15,319 kilometers (km) of transmission lines, which include 14,677 km of transmission lines in operation and 642 km of lines under construction; 113 substations with voltage between 230 and 525KV; and one system operation center located in Rio de Janeiro. The company was founded in 2000 is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:55",
+        "data_coleta": "2026-12-24 13:30:14",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 39.05,
-        "pe_ratio_trailing": 35.825687,
-        "pe_ratio_forward": 9.7018385,
-        "pb_ratio": 1.6356021,
-        "ps_ratio": 10.01958,
-        "ev_ebitda": 10.352,
-        "ev_receita": 6.615,
+        "preco_atual": 38.96,
+        "pe_ratio_trailing": 35.74312,
+        "pe_ratio_forward": 9.679479,
+        "pb_ratio": 1.6318325,
+        "ps_ratio": 9.996487,
+        "ev_ebitda": 10.364,
+        "ev_receita": 6.623,
         "eps_ttm": 1.09,
         "eps_forward": 4.02501,
-        "dividend_yield_ttm_pct": 7.99,
+        "dividend_yield_ttm_pct": 8.01,
         "dividendo_por_acao": 3.12,
         "payout_ratio_pct": null,
         "peg_ratio": null
@@ -3172,19 +3172,19 @@
         "operating_cash_flow_bi": 1.829
       },
       "mercado": {
-        "market_cap_bi": 40.358,
-        "enterprise_value_bi": 26.645,
+        "market_cap_bi": 40.265,
+        "enterprise_value_bi": 26.676,
         "acoes_em_circulacao_bi": 0.344,
         "float_acoes_bi": 0.344,
         "beta": -0.014,
         "52w_max": 46.91,
         "52w_min": 36.8,
-        "media_50d": 40.9522,
-        "media_200d": 40.88575,
-        "volume_medio_30d": 2490206,
+        "media_50d": 40.8024,
+        "media_200d": 40.8672,
+        "volume_medio_30d": 2492806,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
-        "institutional_ownership_pct": 16.66
+        "institutional_ownership_pct": 16.6
       },
       "historico_financeiro": {
         "anual": [
@@ -3305,20 +3305,20 @@
         "resumo_negocio": "Vale S.A., together with its subsidiaries, produces iron ore and nickel in Brazil, Asia, the Middle East, North Africa, Europe, the Americas, and Oceania. The company operates in two segments, Iron Ore Solutions and Vale Base Metals. It extracts, produces, and distributes iron ore, iron ore pellets, briquettes, nickel, copper, other ferrous products, and by-products, including gold, silver, cobalt, platinum-group metals, and other base metals, as well as low-carbon critical minerals. The company also operates logistics systems and distribution centers, such as mining complexes, railways, and maritime terminals, ports, and ships; generates energy from hydroelectric, solar, and wind sources; and engages in greenfield mineral exploration. In addition, it is involved in research; and trading activities. The company was formerly known as Companhia Vale do Rio Doce and changed its name to Vale S.A. in May 2009. Vale S.A. was founded in 1942 and is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:55",
+        "data_coleta": "2026-12-24 13:30:15",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 54.91,
-        "pe_ratio_trailing": 66.156624,
-        "pe_ratio_forward": 5.8417783,
-        "pb_ratio": 1.1998776,
-        "ps_ratio": 1.0827224,
-        "ev_ebitda": 4.606,
-        "ev_receita": 1.495,
+        "preco_atual": 55.1,
+        "pe_ratio_trailing": 66.385544,
+        "pe_ratio_forward": 5.861992,
+        "pb_ratio": 1.2040294,
+        "ps_ratio": 1.0864688,
+        "ev_ebitda": 4.615,
+        "ev_receita": 1.498,
         "eps_ttm": 0.83,
         "eps_forward": 9.399535,
-        "dividend_yield_ttm_pct": 3.7,
+        "dividend_yield_ttm_pct": 3.68,
         "dividendo_por_acao": 2.03,
         "payout_ratio_pct": 508.19,
         "peg_ratio": 3.27
@@ -3351,19 +3351,19 @@
         "operating_cash_flow_bi": 49.852
       },
       "mercado": {
-        "market_cap_bi": 233.684,
-        "enterprise_value_bi": 322.628,
+        "market_cap_bi": 234.493,
+        "enterprise_value_bi": 323.309,
         "acoes_em_circulacao_bi": 4.256,
         "float_acoes_bi": 3.963,
         "beta": 0.739,
         "52w_max": 91.62,
         "52w_min": 54.19,
-        "media_50d": 60.2314,
-        "media_200d": 73.67305,
-        "volume_medio_30d": 26038281,
+        "media_50d": 59.999,
+        "media_200d": 73.55375,
+        "volume_medio_30d": 25939962,
         "short_ratio": null,
         "insider_ownership_pct": 6.46,
-        "institutional_ownership_pct": 46.45
+        "institutional_ownership_pct": 46.44
       },
       "historico_financeiro": {
         "anual": [
@@ -3426,11 +3426,11 @@
           {
             "periodo": "2026-06-30",
             "receita_total_mi": 10498.0,
-            "lucro_bruto_mi": null,
+            "lucro_bruto_mi": 3204.0,
             "ebitda_mi": null,
-            "lucro_liquido_mi": null,
-            "lucro_operacional_mi": null,
-            "pesquisa_desenv_mi": null
+            "lucro_liquido_mi": 1375.0,
+            "lucro_operacional_mi": 2367.0,
+            "pesquisa_desenv_mi": 185.0
           },
           {
             "periodo": "2026-03-31",
@@ -3438,7 +3438,7 @@
             "lucro_bruto_mi": 3085.0,
             "ebitda_mi": null,
             "lucro_liquido_mi": 1893.0,
-            "lucro_operacional_mi": 2594.0,
+            "lucro_operacional_mi": 2606.0,
             "pesquisa_desenv_mi": 131.0
           },
           {
@@ -3462,11 +3462,11 @@
           {
             "periodo": "2025-06-30",
             "receita_total_mi": null,
-            "lucro_bruto_mi": 2719.0,
+            "lucro_bruto_mi": null,
             "ebitda_mi": null,
-            "lucro_liquido_mi": 2117.0,
-            "lucro_operacional_mi": 2174.0,
-            "pesquisa_desenv_mi": 159.0
+            "lucro_liquido_mi": null,
+            "lucro_operacional_mi": null,
+            "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-03-31",
@@ -3493,18 +3493,18 @@
         "resumo_negocio": "Companhia Siderúrgica Nacional, together with its subsidiaries, operates as an integrated steel producer in Brazil and internationally. It operates through five segments: Steel Industry, Mining, Logistics, Energy, and Cement. The Steel Segment offers produce and sells of flat and long steel. The Mining Segment engages in extraction, processing and marketing of iron ore, tin, limestone, and dolomite. The Logistics Segment supplies railways, port concessions, and road fleet. The Cement Segment produces and sells bagged and bulk cement, as well as aggregates, concrete, and other products. The Energy segment is involved in generation and commercialization of energy originating from renewables. It offers flat steel products, such as hot and cold rolled, galvanized, galvalume, pre-painted, and metal sheets products; coil, sheets, and derivatives; tiles and derivatives, pipes, and profiles; long steel products including, reinforcing bars, iron rods, and laminated profiles; food and chemical packaging solutions; and carbochemical products. It also provides steel cutting services; produces and sells cement; operates railways; and generates electric power from its hydroelectric power plants. In addition, the company offers steel solutions and distributions; packaging; logistics services; and certifications. Companhia Siderúrgica Nacional was founded in 1941 and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:56",
+        "data_coleta": "2026-12-24 13:30:16",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 2.96,
+        "preco_atual": 2.97,
         "pe_ratio_trailing": null,
-        "pe_ratio_forward": -1.5489029,
-        "pb_ratio": 0.36403888,
-        "ps_ratio": 0.089619555,
-        "ev_ebitda": 8.569,
+        "pe_ratio_forward": -1.5541357,
+        "pb_ratio": 0.36526874,
+        "ps_ratio": 0.08992232,
+        "ev_ebitda": 8.571,
         "ev_receita": 1.134,
-        "eps_ttm": -2.63,
+        "eps_ttm": -2.72,
         "eps_forward": -1.91103,
         "dividend_yield_ttm_pct": 0.0,
         "dividendo_por_acao": null,
@@ -3539,16 +3539,16 @@
         "operating_cash_flow_bi": -1.39
       },
       "mercado": {
-        "market_cap_bi": 3.925,
-        "enterprise_value_bi": 49.652,
+        "market_cap_bi": 3.938,
+        "enterprise_value_bi": 49.665,
         "acoes_em_circulacao_bi": 1.326,
         "float_acoes_bi": 0.632,
         "beta": 1.489,
         "52w_max": 11.32,
         "52w_min": 2.46,
-        "media_50d": 3.996,
-        "media_200d": 5.3919,
-        "volume_medio_30d": 24439777,
+        "media_50d": 3.9312,
+        "media_200d": 5.3766,
+        "volume_medio_30d": 24375237,
         "short_ratio": null,
         "insider_ownership_pct": 52.3,
         "institutional_ownership_pct": 11.14
@@ -3672,23 +3672,23 @@
         "resumo_negocio": "TIM S.A. engages in the telecommunications sector in Brazil. It offers landline switched telephone services in local, national, and international long-distance modes, as well as personal mobile and multimedia communication services. The company is based in Rio de Janeiro, Brazil. TIM S.A. is a subsidiary of TIM Brasil Serviços e Participações S.A."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:56",
+        "data_coleta": "2026-12-24 13:30:17",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 21.77,
-        "pe_ratio_trailing": 12.805882,
-        "pe_ratio_forward": 10.391309,
-        "pb_ratio": 2.049713,
-        "ps_ratio": 1.8638614,
-        "ev_ebitda": 5.377,
-        "ev_receita": 2.237,
-        "eps_ttm": 1.7,
+        "preco_atual": 21.83,
+        "pe_ratio_trailing": 12.766082,
+        "pe_ratio_forward": 10.419948,
+        "pb_ratio": 2.055362,
+        "ps_ratio": 1.8689983,
+        "ev_ebitda": 5.408,
+        "ev_receita": 2.25,
+        "eps_ttm": 1.71,
         "eps_forward": 2.09502,
-        "dividend_yield_ttm_pct": 6.75,
-        "dividendo_por_acao": 1.47,
+        "dividend_yield_ttm_pct": 3.34,
+        "dividendo_por_acao": 0.73,
         "payout_ratio_pct": 86.1,
-        "peg_ratio": 5.66
+        "peg_ratio": 5.64
       },
       "rentabilidade": {
         "gross_margin_pct": 54.75,
@@ -3718,16 +3718,16 @@
         "operating_cash_flow_bi": 13.792
       },
       "mercado": {
-        "market_cap_bi": 51.743,
-        "enterprise_value_bi": 62.102,
+        "market_cap_bi": 51.886,
+        "enterprise_value_bi": 62.458,
         "acoes_em_circulacao_bi": 2.377,
         "float_acoes_bi": 2.376,
         "beta": 0.097,
         "52w_max": 28.74,
         "52w_min": 16.7,
-        "media_50d": 20.8202,
-        "media_200d": 21.73445,
-        "volume_medio_30d": 8978645,
+        "media_50d": 20.889,
+        "media_200d": 21.7112,
+        "volume_medio_30d": 8858867,
         "short_ratio": null,
         "insider_ownership_pct": 67.77,
         "institutional_ownership_pct": 12.8
@@ -3860,23 +3860,23 @@
         "resumo_negocio": "Metalurgica Gerdau S.A., together with its subsidiaries, produces and supplies long steel products in Brazil, the Americas, and internationally. The company offers rebars, profiles, wires, thick plates, hot-rolled coils, billets, blooms, plates, wire rod, structural profiles, and flat steel and iron ore, as well as bars, including special steels. Metalurgica Gerdau S.A.was formerly known as METALÚRGICA HUGO GERDAU S.A and changed its name to Metalurgica Gerdau S.A. in June 1965. Metalurgica Gerdau S.A. was founded in 1901 and is headquartered in São Paulo, Brazil. Metalurgica Gerdau S.A. operates as a subsidiary of Indac - Indústria, Administração e Comércio S.A."
       },
       "meta": {
-        "data_coleta": "2026-12-23 13:21:57",
+        "data_coleta": "2026-12-24 13:30:17",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 11.02,
-        "pe_ratio_trailing": 15.095891,
-        "pe_ratio_forward": 5.4285717,
-        "pb_ratio": 0.7413886,
-        "ps_ratio": 0.20686968,
-        "ev_ebitda": 5.516,
-        "ev_receita": 0.843,
+        "preco_atual": 11.16,
+        "pe_ratio_trailing": 15.287671,
+        "pe_ratio_forward": 5.497537,
+        "pb_ratio": 0.7508073,
+        "ps_ratio": 0.20949776,
+        "ev_ebitda": 5.535,
+        "ev_receita": 0.845,
         "eps_ttm": 0.73,
         "eps_forward": 2.03,
-        "dividend_yield_ttm_pct": 5.81,
+        "dividend_yield_ttm_pct": 5.73,
         "dividendo_por_acao": 0.64,
         "payout_ratio_pct": 52.4,
-        "peg_ratio": 0.88
+        "peg_ratio": 0.9
       },
       "rentabilidade": {
         "gross_margin_pct": 14.69,
@@ -3906,19 +3906,19 @@
         "operating_cash_flow_bi": 8.897
       },
       "mercado": {
-        "market_cap_bi": 14.533,
-        "enterprise_value_bi": 59.194,
+        "market_cap_bi": 14.717,
+        "enterprise_value_bi": 59.392,
         "acoes_em_circulacao_bi": 0.832,
         "float_acoes_bi": 0.797,
         "beta": 0.758,
         "52w_max": 13.3,
         "52w_min": 7.59,
-        "media_50d": 11.2582,
-        "media_200d": 10.4492,
-        "volume_medio_30d": 12574929,
+        "media_50d": 11.248,
+        "media_200d": 10.46475,
+        "volume_medio_30d": 12547895,
         "short_ratio": null,
         "insider_ownership_pct": 1.75,
-        "institutional_ownership_pct": 60.66
+        "institutional_ownership_pct": 60.56
       },
       "historico_financeiro": {
         "anual": [
